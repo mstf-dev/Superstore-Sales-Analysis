@@ -72,7 +72,5 @@ Profit, profit margin, discount strategy, and customer value are essential for u
 
 ## Author
 
-Mostafa Mousavi
-GitHub: [Your GitHub Profile]
-LinkedIn: [Your LinkedIn Profile]
-
+- Mostafa Mousavi
+- GitHub & LinkedIn: mstf-dev
